@@ -60,7 +60,7 @@ Os scripts preservam registros existentes (`IF NOT EXISTS` / `ON CONFLICT DO NOT
 No seu computador:
 
 ```sh
-npm run admin:password
+-sma
 ```
 
 O comando gera uma senha aleatória, `ADMIN_PASSWORD_HASH` e `ADMIN_SESSION_SECRET`. Guarde a senha em seu gerenciador. Somente o hash e o segredo entram nas variáveis do servidor. Não publique a saída do comando no GitHub. Para trocar a senha e invalidar sessões antigas, gere novos valores e faça novo deploy.
